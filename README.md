@@ -1,7 +1,7 @@
 # 🧠 UCS420 — Cognitive Computing
 
 <p align="center">
-  <b>Assignment Submissions Repository</b><br>
+  <b>Lab Assignments 1–10</b><br>
   Thapar Institute of Engineering & Technology
 </p>
 
