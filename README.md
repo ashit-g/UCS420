@@ -26,39 +26,51 @@
 
 ---
 
-## Assignments
+## 📚 About the Repository
 
-This repository contains the UCS420 Cognitive Computing lab submissions, from Python and numerical computing exercises to NLP, OCR, and knowledge-based assistants.
+This repository contains the **laboratory assignment submissions** for the course **UCS420 — Cognitive Computing**.
 
-| Assignment | Submission | Topics |
-|---|---|---|
-| 1 | [Python exercises](assignment1) | Variables, arithmetic, conditionals, loops, and functions |
-| 2 | [Python data structures](assignment2) | Lists, tuples, sets, dictionaries, and random numbers |
-| 3 | [pandas notebook](Assignment3.ipynb) | DataFrame indexing, Iris CSV, and employee data analysis |
-| 4 | [FAQ exercises](assignment4/) | pandas FAQ data, keyword scoring, category filters, and CSV export |
-| 5 | [NumPy exercises](Assignment5/) | Array operations, indexing, reshaping, and summary statistics |
-| 6 | [NumPy notebook](assignment6.ipynb) | Vectorization, Boolean indexing, copies and views, and ordinary least squares |
-| 7 | [NLP preprocessing notebook](Assignment7.ipynb) | Tokenization, regular expressions, stopwords, stemming, lemmatization, and corpus statistics |
-| 8 | [NLP and text modeling notebook](Assignment8.ipynb) | Bag of words, TF-IDF, Jaccard and cosine similarity, sentiment, word clouds, and LSTM text generation |
-| 9 | [Medicine label reader](assignment9/read_label.py) · [sample image](assignment9/sample-label.png) | OCR, regular-expression field extraction, pandas output, and optional LandingAI parsing |
-| 10 | [Knowledge-based assistant notebook](assignment10.ipynb) | Diabetes-care example with a taxonomy, TF-IDF intent classification, evaluation, and rule-based responses |
+The assignments cover concepts related to:
 
-## Running the submissions
+- 🐍 Python Programming
+- 🔢 NumPy
+- 🐼 Pandas
+- 📊 Data Analysis
+- 📝 Natural Language Processing
+- 👁️ Optical Character Recognition
+- 🧠 Cognitive Computing Concepts
+- 🤖 Intelligent and Knowledge-Based Systems
 
-Use Python 3 and open the `.ipynb` files in Jupyter Notebook or JupyterLab. Install the libraries imported by the assignment you want to run.
+Each assignment is organized separately for easy access and evaluation.
 
-- Assignments 1 and 2 are Python files with no file extension. Run them from the repository root with `python assignment1` or `python assignment2`. The NumPy exercises in Assignment 5 use the same format, for example `python Assignment5/Q1`.
-- Assignment 3 expects the Iris dataset as `Iris.csv` in the notebook's working directory. The notebook generates the employee CSVs.
-- Assignment 4 uses a shared pandas DataFrame. Run `q1` before the other exercises in the same Python session.
-- The NLP notebooks include NLTK data downloads. Assignment 8 also uses TensorFlow for its final LSTM exercise. Type `exit` to stop Assignment 10's interactive prompt.
+---
 
-### Assignment 9 · Medicine label reader
+## 📂 Repository Structure
 
-Run these commands from the repository root using Python 3.12.
-
-```sh
-python -m pip install pandas requests rapidocr-onnxruntime==1.4.4
-python assignment9/read_label.py assignment9/sample-label.png
+```text
+UCS420/
+├── assignment1
+├── assignment2
+├── Assignment3.ipynb
+├── assignment4/
+│   ├── q1
+│   ├── q2
+│   ├── q3
+│   ├── q4
+│   ├── q5
+│   └── q6
+├── Assignment5/
+│   ├── Q1
+│   ├── Q2
+│   ├── Q3
+│   ├── Q4
+│   └── Q5
+├── assignment6.ipynb
+├── Assignment7.ipynb
+├── Assignment8.ipynb
+├── assignment9/
+│   ├── read_label.py
+│   └── sample-label.png
+├── assignment10.ipynb
+└── README.md
 ```
-
-The script prints a table of detected fields and the full transcription. To send the sample to LandingAI for parsing, set `VISION_AGENT_API_KEY` in your environment and run the same command with `--landingai`.
