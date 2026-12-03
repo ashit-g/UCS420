@@ -52,25 +52,12 @@ UCS420/
 ├── assignment1
 ├── assignment2
 ├── Assignment3.ipynb
-├── assignment4/
-│   ├── q1
-│   ├── q2
-│   ├── q3
-│   ├── q4
-│   ├── q5
-│   └── q6
-├── Assignment5/
-│   ├── Q1
-│   ├── Q2
-│   ├── Q3
-│   ├── Q4
-│   └── Q5
+├── assignment4
+├── Assignment5
 ├── assignment6.ipynb
 ├── Assignment7.ipynb
 ├── Assignment8.ipynb
-├── assignment9/
-│   ├── read_label.py
-│   └── sample-label.png
+├── assignment9
 ├── assignment10.ipynb
 └── README.md
 ```
